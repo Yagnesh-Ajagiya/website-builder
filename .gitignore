@@ -1,0 +1,35 @@
+# Dependencies
+node_modules
+.node_modules
+
+# Build outputs
+.output
+.nuxt
+.generate
+dist
+
+# Logs & misc
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Editor directories
+.idea
+.vscode
+*.suo
+*.user
+*.sln.docstates
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Nuxt dev cache
+.cache
+
+# Test coverage
+coverage
